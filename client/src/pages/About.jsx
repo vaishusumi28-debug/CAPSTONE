@@ -1,0 +1,10 @@
+import { Heart, Eye, Compass, ShieldCheck } from "lucide-react";
+import ScrollReveal from "../components/ScrollReveal";
+
+export default function About() {
+  return <main className="inner-page"><section className="page-hero"><div className="container"><span className="eyebrow">THE HEART OF SHE RISE</span><h1>Awareness is where <em>change begins.</em></h1><p>A welcoming information portal designed to make important starting points easier to discover.</p></div></section>
+    <section className="section-pad"><div className="container about-grid"><ScrollReveal><div className="about-photo"><img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=1000&q=85" alt="A supportive community"/></div></ScrollReveal><ScrollReveal delay={100}><span className="eyebrow">OUR PURPOSE</span><h2>Making useful information easier to <em>find.</em></h2><p className="large-copy">Women and families may not always know where to begin when looking for information about rights, public programmes or support services. SHE RISE brings together directory-style information and links to official sources.</p><p>We aim to encourage informed exploration—not replace professional legal, medical or emergency advice.</p></ScrollReveal></div></section>
+    <section className="values-section section-pad"><div className="container"><div className="section-heading"><span className="eyebrow">WHAT GUIDES US</span><h2>Built around <em>access and dignity.</em></h2></div><div className="value-grid">
+      {[["Our mission","Make reliable starting points and support information easier to discover.",Heart],["Our vision","A more informed community where every person can explore available options.",Eye],["Our approach","Organize information clearly and direct visitors to official sources.",Compass],["Our commitment","Respect privacy, communicate responsibly and encourage verification.",ShieldCheck]].map(([title,desc,Icon])=><ScrollReveal key={title}><article className="value-card glass-card"><Icon/><h3>{title}</h3><p>{desc}</p></article></ScrollReveal>)}
+    </div></div></section></main>;
+}
